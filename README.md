@@ -1,6 +1,12 @@
 # NSA 2.0 — Protótipo de portal acadêmico
 
-Front-end demonstrativo de um portal acadêmico, desenvolvido com React e Vite. O objetivo é experimentar navegação e interfaces para perfis de aluno e professor; não é uma integração oficial com o NSA nem um sistema pronto para uso escolar real.
+Front-end demonstrativo do **NSA 2.0**, desenvolvido com React e Vite. Este repositório é uma base experimental de interface para o TCC da equipe, cujo tema de trabalho é **“Ecossistema Digital de Gestão, Inovação e Conexão Educacional: NSA 2.0 e Portal CPS”**.
+
+O TCC propõe dois produtos complementares: NSA 2.0 (plataforma autenticada de gestão e acompanhamento escolar) e Portal CPS (portal público de descoberta, projetos, portfólios, eventos e oportunidades). Este repositório cobre apenas o protótipo inicial do NSA; não contém o ecossistema completo nem o Portal CPS.
+
+Documentação conceitual e proposta acadêmica: [Lab-Tecnico-Etec/lab-central — Ecossistema NSA 2.0 + Portal CPS](https://github.com/Lab-Tecnico-Etec/lab-central/tree/docs/ecossistema-nsa-portal-cps/projetos/ecossistema-cps) e [proposta do TCC](https://github.com/Lab-Tecnico-Etec/lab-central/blob/docs/ecossistema-nsa-portal-cps/projetos/tcc-etec/README.md).
+
+**Status acadêmico:** tema escolhido pela equipe como proposta; aprovação formal, orientação, cronograma e escopo final dependem da ETEC. A arquitetura e os módulos ampliados continuam em planejamento.
 
 ## Estado real
 
