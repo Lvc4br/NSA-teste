@@ -6,7 +6,13 @@ O TCC propõe dois produtos complementares: NSA 2.0 (plataforma autenticada de g
 
 Documentação conceitual e proposta acadêmica: [Lab-Tecnico-Etec/lab-central — Ecossistema NSA 2.0 + Portal CPS](https://github.com/Lab-Tecnico-Etec/lab-central/tree/docs/ecossistema-nsa-portal-cps/projetos/ecossistema-cps) e [proposta do TCC](https://github.com/Lab-Tecnico-Etec/lab-central/blob/docs/ecossistema-nsa-portal-cps/projetos/tcc-etec/README.md).
 
-**Status acadêmico:** tema escolhido pela equipe como proposta; aprovação formal, orientação, cronograma e escopo final dependem da ETEC. A arquitetura e os módulos ampliados continuam em planejamento.
+**Status acadêmico:** tema escolhido pela equipe como proposta; aprovação formal, orientação, cronograma e escopo final dependem da ETEC.
+
+## Arquitetura de referência do TCC
+
+Os diagramas consolidados, modelo lógico de dados, fluxos, matriz de permissões, deployment, contratos de API, ADRs e plano de testes estão na [documentação de arquitetura do TCC](https://github.com/Lab-Tecnico-Etec/lab-central/tree/main/projetos/tcc-etec/arquitetura).
+
+A arquitetura descrita é uma **proposta-alvo**. Este repositório ainda não contém backend FastAPI, banco PostgreSQL ou autenticação real. O código atual continua sendo um protótipo React/Vite com dados simulados.
 
 ## Estado real
 
