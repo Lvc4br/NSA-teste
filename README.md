@@ -24,6 +24,9 @@ A arquitetura descrita é uma **proposta-alvo**. Este repositório ainda não co
 
 ## Arquitetura
 
+A descrição do estado atual deste repositório e do caminho de evolução está em [docs/ARCHITECTURE.md](./docs/ARCHITECTURE.md). A arquitetura completa do ecossistema e os diagramas transversais estão na [central do TCC](https://github.com/Lab-Tecnico-Etec/lab-central/tree/main/projetos/tcc-etec/arquitetura).
+
+
 ```mermaid
 flowchart TD
     A[index.html] --> B[main.jsx]
