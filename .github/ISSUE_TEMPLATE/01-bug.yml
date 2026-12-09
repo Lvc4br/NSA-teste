@@ -1,0 +1,30 @@
+name: Reportar problema no protótipo NSA
+description: Relate falhas na interface demonstrativa, navegação ou dados simulados.
+title: "[BUG] "
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área
+      options: [Login demonstrativo, Alternância de perfis, Dashboard, Navegação, Dados simulados, Responsividade, Acessibilidade, Build/Testes, Outra]
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Passos para reproduzir
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Resultado esperado e observado
+    validations:
+      required: true
+  - type: textarea
+    id: boundary
+    attributes:
+      label: Confirmação do limite do protótipo
+      description: Não inclua dados reais de alunos. O login e a sessão atuais são demonstrativos, não autenticação real.
+    validations:
+      required: true

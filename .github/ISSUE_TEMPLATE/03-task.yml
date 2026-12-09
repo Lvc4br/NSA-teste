@@ -1,0 +1,22 @@
+name: Registrar tarefa técnica ou acadêmica
+description: Registre pesquisa, documentação, interface ou validação do protótipo.
+title: "[TASK] "
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objetivo e entregáveis
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Critérios de conclusão
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: Referências da documentação central
+    validations:
+      required: false
