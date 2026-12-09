@@ -1,0 +1,30 @@
+name: Propor melhoria no protótipo NSA
+description: Melhoria de interface ou experiência dentro do escopo demonstrativo.
+title: "[FEATURE] "
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área
+      options: [Experiência do aluno, Experiência do professor, Coordenação, Responsáveis, Navegação, Acessibilidade, Outra]
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: Necessidade e perfil de usuário
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposta e critérios de aceite
+    validations:
+      required: true
+  - type: textarea
+    id: architecture
+    attributes:
+      label: Dependências e impacto na arquitetura futura
+      description: Diferencie protótipo visual de autenticação, API ou persistência real ainda não implementadas.
+    validations:
+      required: false
